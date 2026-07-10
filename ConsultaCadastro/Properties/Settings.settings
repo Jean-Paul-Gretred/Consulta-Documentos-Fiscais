@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="ConsultaCadastro.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="CaminhoCertificado" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Caminho certificado.pfx</Value>
+    </Setting>
+    <Setting Name="SenhaCertificado" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Senha certificado</Value>
+    </Setting>
+    <Setting Name="Nome_BD_PRODUÇÃO" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BANCO DE DADOS</Value>
+    </Setting>
+    <Setting Name="Servidor_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">SERVIDOR SQL</Value>
+    </Setting>
+    <Setting Name="Usuario_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Senha_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="CNPJ" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">CNPJ</Value>
+    </Setting>
+    <Setting Name="CaminhoSalvarXML" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">C:\Users\Jean\Desktop\Notas  BBC</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

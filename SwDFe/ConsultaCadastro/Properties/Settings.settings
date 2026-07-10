@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="ConsultaCadastro.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="CaminhoCertificado" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">C:\Users\Jean\Desktop\cert\bin\CERTIFICADOS\A POPULAR ARMARINHO LTDA - 2025 01 15.p12</Value>
+    </Setting>
+    <Setting Name="SenhaCertificado" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">123456</Value>
+    </Setting>
+    <Setting Name="Nome_BD_PRODUÇÃO" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BSIG2_IMPACTO_HOMOLOGACAO</Value>
+    </Setting>
+    <Setting Name="Servidor_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">sw10\SQL2019</Value>
+    </Setting>
+    <Setting Name="Usuario_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">sa</Value>
+    </Setting>
+    <Setting Name="Senha_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="CNPJ" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">22489959000175</Value>
+    </Setting>
+    <Setting Name="CaminhoSalvarXML" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">c:\testenfe\doczipPOP</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
