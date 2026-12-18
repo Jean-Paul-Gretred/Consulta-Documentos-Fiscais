@@ -1,4 +1,4 @@
-# Fiscal-Documents-Manager
+# Consulta de Documentos Fiscais
 
 Aplicação desktop em C# para consulta e distribuição de documentos fiscais eletrônicos (DF-e).
 
