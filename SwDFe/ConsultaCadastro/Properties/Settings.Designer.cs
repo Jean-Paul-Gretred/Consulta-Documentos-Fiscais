@@ -25,8 +25,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("C:\\Users\\Jean\\Desktop\\cert\\bin\\CERTIFICADOS\\A POPULAR ARMARINHO LTDA - 2025 01 15" +
-            ".p12")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CERTIFICATE_PATH")]
         public string CaminhoCertificado {
             get {
                 return ((string)(this["CaminhoCertificado"]));
@@ -35,7 +34,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("123456")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CERTIFICATE_PASSWORD")]
         public string SenhaCertificado {
             get {
                 return ((string)(this["SenhaCertificado"]));
@@ -44,7 +43,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("BSIG2_IMPACTO_HOMOLOGACAO")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_NAME")]
         public string Nome_BD_PRODUÇÃO {
             get {
                 return ((string)(this["Nome_BD_PRODUÇÃO"]));
@@ -53,7 +52,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("sw10\\SQL2019")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_SERVER")]
         public string Servidor_BD {
             get {
                 return ((string)(this["Servidor_BD"]));
@@ -62,7 +61,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("sa")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_USER")]
         public string Usuario_BD {
             get {
                 return ((string)(this["Usuario_BD"]));
@@ -71,7 +70,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_PASSWORD")]
         public string Senha_BD {
             get {
                 return ((string)(this["Senha_BD"]));
@@ -80,7 +79,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("22489959000175")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_COMPANY_TAX_ID")]
         public string CNPJ {
             get {
                 return ((string)(this["CNPJ"]));
@@ -89,7 +88,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("c:\\testenfe\\doczipPOP")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_XML_OUTPUT_PATH")]
         public string CaminhoSalvarXML {
             get {
                 return ((string)(this["CaminhoSalvarXML"]));
