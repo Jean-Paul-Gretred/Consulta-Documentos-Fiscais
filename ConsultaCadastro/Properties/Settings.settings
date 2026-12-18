@@ -3,28 +3,28 @@
   <Profiles />
   <Settings>
     <Setting Name="CaminhoCertificado" Type="System.String" Scope="Application">
-      <Value Profile="(Default)">Caminho certificado.pfx</Value>
+      <Value Profile="(Default)">YOUR_CERTIFICATE_PATH</Value>
     </Setting>
     <Setting Name="SenhaCertificado" Type="System.String" Scope="Application">
-      <Value Profile="(Default)">Senha certificado</Value>
+      <Value Profile="(Default)">YOUR_CERTIFICATE_PASSWORD</Value>
     </Setting>
     <Setting Name="Nome_BD_PRODUÇÃO" Type="System.String" Scope="Application">
-      <Value Profile="(Default)">BANCO DE DADOS</Value>
+      <Value Profile="(Default)">YOUR_DATABASE_NAME</Value>
     </Setting>
     <Setting Name="Servidor_BD" Type="System.String" Scope="Application">
-      <Value Profile="(Default)">SERVIDOR SQL</Value>
+      <Value Profile="(Default)">YOUR_DATABASE_SERVER</Value>
     </Setting>
     <Setting Name="Usuario_BD" Type="System.String" Scope="Application">
-      <Value Profile="(Default)" />
+      <Value Profile="(Default)">YOUR_DATABASE_USER</Value>
     </Setting>
     <Setting Name="Senha_BD" Type="System.String" Scope="Application">
-      <Value Profile="(Default)" />
+      <Value Profile="(Default)">YOUR_DATABASE_PASSWORD</Value>
     </Setting>
     <Setting Name="CNPJ" Type="System.String" Scope="Application">
-      <Value Profile="(Default)">CNPJ</Value>
+      <Value Profile="(Default)">YOUR_COMPANY_TAX_ID</Value>
     </Setting>
     <Setting Name="CaminhoSalvarXML" Type="System.String" Scope="Application">
-      <Value Profile="(Default)">C:\Users\Jean\Desktop\Notas  BBC</Value>
+      <Value Profile="(Default)">YOUR_XML_OUTPUT_PATH</Value>
     </Setting>
   </Settings>
 </SettingsFile>
