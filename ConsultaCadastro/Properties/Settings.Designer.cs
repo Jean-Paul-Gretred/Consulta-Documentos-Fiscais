@@ -25,7 +25,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("Caminho certificado.pfx")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CERTIFICATE_PATH")]
         public string CaminhoCertificado {
             get {
                 return ((string)(this["CaminhoCertificado"]));
@@ -34,7 +34,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("Senha certificado")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CERTIFICATE_PASSWORD")]
         public string SenhaCertificado {
             get {
                 return ((string)(this["SenhaCertificado"]));
@@ -43,7 +43,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("BANCO DE DADOS")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_NAME")]
         public string Nome_BD_PRODUÇÃO {
             get {
                 return ((string)(this["Nome_BD_PRODUÇÃO"]));
@@ -52,7 +52,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("SERVIDOR SQL")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_SERVER")]
         public string Servidor_BD {
             get {
                 return ((string)(this["Servidor_BD"]));
@@ -61,7 +61,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_USER")]
         public string Usuario_BD {
             get {
                 return ((string)(this["Usuario_BD"]));
@@ -70,7 +70,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DATABASE_PASSWORD")]
         public string Senha_BD {
             get {
                 return ((string)(this["Senha_BD"]));
@@ -79,7 +79,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CNPJ")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_COMPANY_TAX_ID")]
         public string CNPJ {
             get {
                 return ((string)(this["CNPJ"]));
@@ -88,7 +88,7 @@ namespace ConsultaCadastro.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("C:\\Users\\Jean\\Desktop\\Notas  BBC")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_XML_OUTPUT_PATH")]
         public string CaminhoSalvarXML {
             get {
                 return ((string)(this["CaminhoSalvarXML"]));
